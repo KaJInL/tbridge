@@ -62,12 +62,4 @@
 
 ---
 
-## 贡献指南
-
-如果您发现任何问题或有改进建议，欢迎：
-1. 提交 [Issue](https://github.com/KaJInL/tbridge/issues)
-2. 创建 [Pull Request](https://github.com/KaJInL/tbridge/pulls)
-
----
-
 [1.0.0]: https://github.com/KaJInL/tbridge/releases/tag/v0.1.0

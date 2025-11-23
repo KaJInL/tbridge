@@ -165,9 +165,9 @@ bridge.callJS(method: "onUserLogin", params: ["userId": "123"])
 
 ### 平台文档
 
-- [前端文档 (TypeScript/JavaScript)](../tbridge-ts/README.md)
-- [Android 文档 (Kotlin)](../tbridge_android/README.md)
-- [iOS 文档 (Swift)](../tbridge-ios/README.md)
+- [前端文档 (TypeScript/JavaScript)](https://github.com/KaJInL/tbridge-ts/blob/main/README.md)
+- [Android 文档 (Kotlin)](https://github.com/KaJInL/tbridge_android/blob/main/README.md)
+- [iOS 文档 (Swift)](https://github.com/KaJInL/tbridge_android/blob/main/README.md)
 
 ## 🔗 仓库链接
 
